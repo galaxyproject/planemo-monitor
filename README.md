@@ -3,7 +3,7 @@
 This repository monitors repositories containing [Galaxy](https://galaxyproject.org/) and CWL tools and opens requests to
 https://github.com/BioContainers/multi-package-containers to register mulled containers for combinations
 of requirements that are not already published or registered. The result of this is that these
-tools will have containers published and available on quay.io.
+tools will have containers published and available on [quay.io](https://quay.io/biocontainers/).
 
 ## Adding Your Repository
 
